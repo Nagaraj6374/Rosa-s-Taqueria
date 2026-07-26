@@ -1,0 +1,6 @@
+{
+  "name": "Rosa's Taqueria",
+  "description": "A premium modern Mexican restaurant application offering authentic menus, table reservations, online ordering with live tracking, loyalty rewards, customer profile dashboard, and comprehensive admin restaurant management.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
